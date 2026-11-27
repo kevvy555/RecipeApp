@@ -1,0 +1,50 @@
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'com.kevvy555.recipeapp'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'com.kevvy555.recipeapp'
+        minSdk 23
+        targetSdk 34
+        versionCode 1
+        versionName '2.7.1'
+        testInstrumentationRunner 'androidx.test.runner.AndroidJUnitRunner'
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    sourceSets.main.assets.srcDir(layout.buildDirectory.dir('generated/webAssets'))
+}
+
+dependencies {
+    implementation 'androidx.webkit:webkit:1.12.1'
+    androidTestImplementation 'androidx.test:runner:1.6.2'
+    androidTestImplementation 'androidx.test.ext:junit:1.2.1'
+    androidTestImplementation 'androidx.test:core:1.6.1'
+}
+
+// The website is the single source of truth. Only the bundled export and print
+// adapters differ, and the original website files are never modified.
+def webRoot = rootProject.projectDir.parentFile
+def output = layout.buildDirectory.dir('generated/webAssets')
+tasks.register('bundleWeb', Sync) {
+    from(webRoot) { include 'index.html', 'css/**', 'js/**', 'data/**' }
+    from('src/main/web')
+    into(output)
+    inputs.property('androidAdapterVersion', 1)
+    doLast {
+        def entry = new File(output.get().asFile, 'index.html')
+        def html = entry.getText('UTF-8')
+        def anchor = '<script type="module" src="./js/app.js"></script>'
+        if (!html.contains(anchor)) throw new GradleException('Web entry point changed; update Android adapter')
+        entry.setText(html.replace(anchor, '<script src="./android-adapter.js"></script>\n  ' + anchor), 'UTF-8')
+        def transfer = new File(output.get().asFile, 'js/persistence/dataTransfer.js')
+        def source = transfer.getText('UTF-8')
+        def marker = 'const payload = buildExportPayload(state);'
+        if (!source.contains(marker)) throw new GradleException('Export implementation changed; update Android adapter')
+        transfer.setText(source.replace(marker, marker + '\n  if (window.recipeAndroidExport) { window.recipeAndroidExport(payload); return; }'), 'UTF-8')
+    }
+}
+tasks.named('preBuild').configure { dependsOn('bundleWeb') }
