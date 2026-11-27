@@ -51,6 +51,14 @@
           "name": "Black Pudding",
           "category": "Other",
           "preferredShopId": "butchers"
+        },
+        {
+          "id": "beef-dripping",
+          "name": "Beef Dripping",
+          "category": "Fat & Oil",
+          "categoryOverride": true,
+          "introducedInRevision": 6,
+          "preferredShopId": "butchers"
         }
       ]
     },
@@ -723,6 +731,14 @@
           "categoryOverride": true,
           "introducedInRevision": 5,
           "isFood": false
+        },
+        {
+          "id": "chicken-stock",
+          "name": "Chicken Stock",
+          "category": "Pantry",
+          "categoryOverride": true,
+          "introducedInRevision": 6,
+          "preferredShopId": "farm-shop"
         }
       ]
     },
@@ -849,6 +865,14 @@
           "category": "Seeds",
           "categoryOverride": true,
           "introducedInRevision": 5,
+          "preferredShopId": "health-food-shop"
+        },
+        {
+          "id": "pink-himalayan-salt",
+          "name": "Pink Himalayan Salt",
+          "category": "Salt / Seasoning",
+          "categoryOverride": true,
+          "introducedInRevision": 6,
           "preferredShopId": "health-food-shop"
         }
       ]
@@ -1744,6 +1768,214 @@
           "categoryOverride": true,
           "introducedInRevision": 4,
           "preferredShopId": "farm-shop"
+        },
+        {
+          "id": "dijon-mustard",
+          "name": "Dijon Mustard",
+          "category": "Sauce & Condiment",
+          "categoryOverride": true,
+          "introducedInRevision": 6,
+          "preferredShopId": "supermarket"
+        },
+        {
+          "id": "tartare-sauce",
+          "name": "Tartare Sauce",
+          "category": "Sauce & Condiment",
+          "categoryOverride": true,
+          "introducedInRevision": 6,
+          "preferredShopId": "supermarket"
+        },
+        {
+          "id": "lime-pickle",
+          "name": "Lime Pickle",
+          "category": "Sauce & Condiment",
+          "categoryOverride": true,
+          "introducedInRevision": 6,
+          "preferredShopId": "supermarket"
+        },
+        {
+          "id": "hot-chilli-sauce",
+          "name": "Hot Chilli Sauce",
+          "category": "Sauce & Condiment",
+          "categoryOverride": true,
+          "introducedInRevision": 6,
+          "preferredShopId": "supermarket"
+        },
+        {
+          "id": "bottled-lemon-juice",
+          "name": "Bottled Lemon Juice",
+          "category": "Pantry",
+          "categoryOverride": true,
+          "introducedInRevision": 6,
+          "preferredShopId": "supermarket"
+        },
+        {
+          "id": "chopped-red-chillies-in-a-jar",
+          "name": "Chopped Red Chillies in a Jar",
+          "category": "Sauce & Condiment",
+          "categoryOverride": true,
+          "introducedInRevision": 6,
+          "preferredShopId": "supermarket"
+        },
+        {
+          "id": "pickled-jalapenos",
+          "name": "Pickled Jalapeños",
+          "category": "Sauce & Condiment",
+          "categoryOverride": true,
+          "introducedInRevision": 6,
+          "preferredShopId": "supermarket"
+        },
+        {
+          "id": "pickled-gherkins",
+          "name": "Pickled Gherkins",
+          "category": "Sauce & Condiment",
+          "categoryOverride": true,
+          "introducedInRevision": 6,
+          "preferredShopId": "supermarket"
+        },
+        {
+          "id": "duck-fat",
+          "name": "Duck Fat",
+          "category": "Fat & Oil",
+          "categoryOverride": true,
+          "introducedInRevision": 6,
+          "preferredShopId": "supermarket"
+        },
+        {
+          "id": "beef-stock-cubes",
+          "name": "Beef Stock Cubes",
+          "category": "Pantry",
+          "categoryOverride": true,
+          "introducedInRevision": 6,
+          "preferredShopId": "supermarket"
+        },
+        {
+          "id": "panko-breadcrumbs",
+          "name": "Panko Breadcrumbs",
+          "category": "Pantry",
+          "categoryOverride": true,
+          "introducedInRevision": 6,
+          "preferredShopId": "supermarket"
+        },
+        {
+          "id": "tinned-sweetcorn",
+          "name": "Tinned Sweetcorn",
+          "category": "Tinned",
+          "categoryOverride": true,
+          "introducedInRevision": 6,
+          "preferredShopId": "supermarket"
+        },
+        {
+          "id": "tinned-pineapple",
+          "name": "Tinned Pineapple",
+          "category": "Tinned",
+          "categoryOverride": true,
+          "introducedInRevision": 6,
+          "preferredShopId": "supermarket"
+        },
+        {
+          "id": "dried-black-beans",
+          "name": "Dried Black Beans",
+          "category": "Beans & Pulses",
+          "categoryOverride": true,
+          "introducedInRevision": 6,
+          "preferredShopId": "supermarket"
+        },
+        {
+          "id": "teff-flour",
+          "name": "Teff Flour",
+          "category": "Baking",
+          "categoryOverride": true,
+          "introducedInRevision": 6,
+          "preferredShopId": "supermarket"
+        },
+        {
+          "id": "gram-flour",
+          "name": "Gram Flour",
+          "category": "Baking",
+          "categoryOverride": true,
+          "introducedInRevision": 6,
+          "preferredShopId": "supermarket"
+        },
+        {
+          "id": "potato-flour",
+          "name": "Potato Flour",
+          "category": "Baking",
+          "categoryOverride": true,
+          "introducedInRevision": 6,
+          "preferredShopId": "supermarket"
+        },
+        {
+          "id": "sorghum-flour",
+          "name": "Sorghum Flour",
+          "category": "Baking",
+          "categoryOverride": true,
+          "introducedInRevision": 6,
+          "preferredShopId": "supermarket"
+        },
+        {
+          "id": "buckwheat-flour",
+          "name": "Buckwheat Flour",
+          "category": "Baking",
+          "categoryOverride": true,
+          "introducedInRevision": 6,
+          "preferredShopId": "supermarket"
+        },
+        {
+          "id": "icing-sugar",
+          "name": "Icing Sugar",
+          "category": "Baking",
+          "categoryOverride": true,
+          "introducedInRevision": 6,
+          "preferredShopId": "supermarket"
+        },
+        {
+          "id": "demerara-sugar",
+          "name": "Demerara Sugar",
+          "category": "Baking",
+          "categoryOverride": true,
+          "introducedInRevision": 6,
+          "preferredShopId": "supermarket"
+        },
+        {
+          "id": "golden-syrup",
+          "name": "Golden Syrup",
+          "category": "Baking",
+          "categoryOverride": true,
+          "introducedInRevision": 6,
+          "preferredShopId": "supermarket"
+        },
+        {
+          "id": "baking-powder",
+          "name": "Baking Powder",
+          "category": "Baking",
+          "categoryOverride": true,
+          "introducedInRevision": 6,
+          "preferredShopId": "supermarket"
+        },
+        {
+          "id": "cocoa-powder",
+          "name": "Cocoa Powder",
+          "category": "Baking",
+          "categoryOverride": true,
+          "introducedInRevision": 6,
+          "preferredShopId": "supermarket"
+        },
+        {
+          "id": "bicarbonate-of-soda",
+          "name": "Bicarbonate of Soda",
+          "category": "Baking",
+          "categoryOverride": true,
+          "introducedInRevision": 6,
+          "preferredShopId": "supermarket"
+        },
+        {
+          "id": "tapioca-flour",
+          "name": "Tapioca Flour",
+          "category": "Baking",
+          "categoryOverride": true,
+          "introducedInRevision": 6,
+          "preferredShopId": "supermarket"
         }
       ]
     }
