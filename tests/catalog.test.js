@@ -148,3 +148,36 @@ test('normalizing an item preserves its remembered shopping size', () => {
   const item = normalizeItem({ name: 'Milk', defaultShoppingSize: '2L', preferredShopId: 'supermarket' });
   assert.equal(item.defaultShoppingSize, '2L');
 });
+
+test('revision 4 updates existing shopping items without losing identity or availability preferences', () => {
+  const catalog = buildSeedCatalog({ Dairy: [['Butter', 717, '']], Fruit: [['Apple', 52, '']] }, { shops: [
+    { id: 'farm-shop', items: [{ id: 'apples', name: 'Apples', category: 'Fruit', introducedInRevision: 4, categoryOverride: true }] },
+    { id: 'supermarket', items: [
+      { id: 'apples', name: 'Apples', category: 'Fruit', preferredShopId: 'farm-shop', introducedInRevision: 4, categoryOverride: true },
+      { id: 'butter', name: 'Salted Butter', renameFrom: 'Butter', nutritionName: 'Butter', category: 'Dairy', introducedInRevision: 4, categoryOverride: true }
+    ] }
+  ] });
+  const state = { items: [
+    { id: 'item-butter', name: 'Butter', category: 'Dairy', caloriesPer100g: 717, shops: [{ shopId: 'supermarket', available: true }] },
+    { id: 'local-apples', name: 'Apples', category: 'Other', preferredShopId: 'farm-shop', shops: [{ shopId: 'farm-shop', available: false }] }
+  ], recipes: [{ ingredients: [{ itemId: 'item-butter' }] }], shopping: { shops: [{ id: 'supermarket', frequency: { 'item-butter': 2 }, current: { quantities: { 'item-butter': 1 } } }] } };
+  const next = applyShoppingCatalogRevision(state, catalog);
+  assert.equal(next.items.length, 2);
+  assert.equal(next.items[0].name, 'Salted Butter');
+  assert.equal(next.items[0].id, 'item-butter');
+  assert.equal(next.items[1].category, 'Fruit');
+  assert.equal(itemAvailableAtShop(next.items[1], 'farm-shop'), false);
+  assert.equal(itemAvailableAtShop(next.items[1], 'supermarket'), true);
+  assert.equal(next.items[1].preferredShopId, 'farm-shop');
+  assert.deepEqual(next.recipes, state.recipes);
+  assert.deepEqual(next.shopping, state.shopping);
+  assert.deepEqual(applyShoppingCatalogRevision(next, catalog), next);
+});
+
+test('shopping category override wins over nutrition category', () => {
+  const catalog = buildSeedCatalog({ 'Snack & Sweet': [['Ice cream, vanilla', 207, '']] }, { shops: [
+    { id: 'supermarket', items: [{ name: 'Ice cream, vanilla', category: 'Frozen', categoryOverride: true, introducedInRevision: 4 }] }
+  ] });
+  assert.equal(catalog.items[0].category, 'Frozen');
+  assert.equal(catalog.items[0].caloriesPer100g, 207);
+});

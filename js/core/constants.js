@@ -1,6 +1,6 @@
 export const APP_VERSION = '2.7.1';
 export const DATA_SCHEMA_VERSION = 2;
-export const CATALOG_REVISION = 3;
+export const CATALOG_REVISION = 4;
 
 export const STORAGE_KEYS = Object.freeze({
   items: 'recipeApp.items.v2',
@@ -20,7 +20,7 @@ export const LEGACY_STORAGE_KEYS = Object.freeze({
 export const GROCERY_CATEGORIES = Object.freeze([
   'Protein', 'Fish & Seafood', 'Carbohydrate', 'Bread & Bakery', 'Breakfast', 'Vegetable', 'Fruit', 'Dairy',
   'Fat & Oil', 'Nuts & Seeds', 'Beans & Pulses', 'Sauce & Condiment', 'Pantry', 'Snack & Sweet', 'Drink',
-  'Household', 'Cleaning', 'Toiletries', 'Paper Goods', 'Pet Supplies', 'Other'
+  'Vegetables', 'Tinned', 'Frozen', 'Pasta', 'Baking', 'Household', 'Cleaning', 'Toiletries', 'Paper Goods', 'Pet Supplies', 'Other'
 ]);
 
 export const DAYS = Object.freeze(['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday']);

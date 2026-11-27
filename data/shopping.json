@@ -1,1 +1,1407 @@
-{"shops":[{"id":"butchers","name":"Butchers","items":[{"id":"bacon","name":"Bacon","category":"Meat","preferredShopId":"farm-shop"},{"id":"sausages","name":"Sausages","category":"Meat","preferredShopId":"farm-shop"},{"id":"chicken","name":"Chicken","category":"Meat"},{"id":"lamb-kebabs","name":"Lamb Kebabs","category":"Meat"},{"id":"chicken-kebabs","name":"Chicken Kebabs","category":"Meat"},{"id":"burgers","name":"Burgers","category":"Meat"},{"id":"ham","name":"Ham","category":"Meat / Deli"},{"id":"eggs","name":"Eggs","category":"Eggs"},{"id":"black-pudding","name":"Black Pudding","category":"Other","preferredShopId":"butchers"}]},{"id":"farm-shop","name":"Farm Shop","items":[{"id":"eggs","name":"Eggs","category":"Eggs"},{"id":"six-seed-bread","name":"Six Seed Bread","category":"Bread / Bakery"},{"id":"sausage-roll","name":"Sausage Roll","category":"Bakery / Savoury"},{"id":"cornish-pasty","name":"Cornish Pasty","category":"Bakery / Savoury"},{"id":"seaweed-oat-biscuits","name":"Seaweed Oat Biscuits","category":"Biscuits / Snacks"},{"id":"salami","name":"Salami","category":"Meat / Deli"},{"id":"double-cream","name":"Double Cream","category":"Dairy"},{"id":"yeast","name":"Yeast","category":"Baking"},{"id":"hash-browns","name":"Hash Browns","category":"Frozen / Potato"},{"id":"apples","name":"Apples","category":"Fruit"},{"id":"strawberries","name":"Strawberries","category":"Fruit"},{"id":"grapes","name":"Grapes","category":"Fruit"},{"id":"limes","name":"Limes","category":"Fruit"},{"id":"lemons","name":"Lemons","category":"Fruit"},{"id":"fresh-orange","name":"Fresh Orange","category":"Fruit"},{"id":"cabbage","name":"Cabbage","category":"Vegetables"},{"id":"cauliflower","name":"Cauliflower","category":"Vegetables"},{"id":"carrots","name":"Carrots","category":"Vegetables"},{"id":"celery","name":"Celery","category":"Vegetables"},{"id":"cucumber","name":"Cucumber","category":"Vegetables"},{"id":"tomatoes","name":"Tomatoes","category":"Vegetables"},{"id":"mushrooms","name":"Mushrooms","category":"Vegetables"},{"id":"peppers","name":"Peppers","category":"Vegetables"},{"id":"asparagus","name":"Asparagus","category":"Vegetables"},{"id":"broccoli","name":"Broccoli","category":"Vegetables"},{"id":"lettuce","name":"Lettuce","category":"Vegetables"},{"id":"red-onion","name":"Red Onion","category":"Vegetables"},{"id":"potatoes","name":"Potatoes","category":"Vegetables"},{"id":"parsnips","name":"Parsnips","category":"Vegetables"},{"id":"garlic","name":"Garlic","category":"Vegetables"},{"id":"bacon","name":"Bacon","category":"Protein","preferredShopId":"farm-shop"},{"id":"sausages","name":"Sausages","category":"Protein","preferredShopId":"farm-shop"},{"id":"macorune","name":"Macorune","category":"Other","preferredShopId":"farm-shop"},{"id":"samosa","name":"Samosa","category":"Other","preferredShopId":"farm-shop"},{"id":"orange-juice","name":"Orange juice","category":"Drink","preferredShopId":"farm-shop"}]},{"id":"health-food-shop","name":"Health Food Shop","items":[{"id":"oats","name":"Oats","category":"Grains & Staples"},{"id":"buckwheat","name":"Buckwheat","category":"Grains & Staples"},{"id":"nuts","name":"Nuts","category":"Nuts"},{"id":"seeds","name":"Seeds","category":"Seeds"},{"id":"dried-fruit","name":"Dried Fruit","category":"Dried Fruit"},{"id":"salt","name":"Salt","category":"Salt / Seasoning"}]},{"id":"supermarket","name":"Supermarket","items":[{"id":"basmati-rice","name":"Basmati Rice","category":"Grains & Staples"},{"id":"rice","name":"Rice","category":"Grains & Staples"},{"id":"gluten-free-pasta","name":"Gluten-Free Pasta","category":"Pasta"},{"id":"pasta","name":"Pasta","category":"Pasta"},{"id":"bagels","name":"Bagels","category":"Bread / Bakery"},{"id":"tortilla-wraps","name":"Tortilla Wraps","category":"Bread / Bakery"},{"id":"bread","name":"Bread","category":"Bread / Bakery"},{"id":"butter","name":"Butter","category":"Dairy"},{"id":"mozzarella","name":"Mozzarella","category":"Dairy"},{"id":"natural-yoghurt","name":"Natural Yoghurt","category":"Dairy"},{"id":"cream-cheese","name":"Cream Cheese","category":"Dairy"},{"id":"sour-cream","name":"Sour Cream","category":"Dairy"},{"id":"oat-milk","name":"Oat Milk","category":"Drinks / Milk Alternatives"},{"id":"tuna","name":"Tuna","category":"Tinned Fish"},{"id":"sardines","name":"Sardines","category":"Tinned Fish"},{"id":"mackerel","name":"Mackerel","category":"Tinned Fish"},{"id":"salmon","name":"Salmon","category":"Tinned Fish"},{"id":"chickpeas","name":"Chickpeas","category":"Tinned / Legumes"},{"id":"beans","name":"Beans","category":"Tinned / Legumes"},{"id":"tinned-tomatoes","name":"Tinned Tomatoes","category":"Tinned"},{"id":"coconut-cream","name":"Coconut Cream","category":"Tinned"},{"id":"fish-fingers","name":"Fish Fingers","category":"Frozen"},{"id":"gluten-free-fish-fingers","name":"Gluten-Free Fish Fingers","category":"Frozen"},{"id":"crisps","name":"Crisps","category":"Snacks"},{"id":"chocolate","name":"Chocolate","category":"Snacks"},{"id":"tea","name":"Tea","category":"Drinks"},{"id":"coffee","name":"Coffee","category":"Drinks"},{"id":"coriander-ground","name":"Coriander (Ground)","category":"Spices"},{"id":"cumin","name":"Cumin","category":"Spices"},{"id":"paprika","name":"Paprika","category":"Spices"},{"id":"smoked-paprika","name":"Smoked Paprika","category":"Spices"},{"id":"turmeric","name":"Turmeric","category":"Spices"},{"id":"garam-masala","name":"Garam Masala","category":"Spices"},{"id":"black-pepper","name":"Black Pepper","category":"Spices"},{"id":"white-pepper","name":"White Pepper","category":"Spices"},{"id":"cayenne-pepper","name":"Cayenne Pepper","category":"Spices"},{"id":"chilli-powder","name":"Chilli Powder","category":"Spices"},{"id":"chilli-flakes","name":"Chilli Flakes","category":"Spices"},{"id":"cumin-seeds","name":"Cumin Seeds","category":"Spices"},{"id":"coriander-seeds","name":"Coriander Seeds","category":"Spices"},{"id":"cinnamon","name":"Cinnamon","category":"Spices"},{"id":"nutmeg","name":"Nutmeg","category":"Spices"},{"id":"allspice","name":"Allspice","category":"Spices","preferredShopId":"supermarket","available":false},{"id":"ginger-ground","name":"Ginger (Ground)","category":"Spices"},{"id":"cardamom","name":"Cardamom","category":"Spices"},{"id":"cloves","name":"Cloves","category":"Spices"},{"id":"star-anise","name":"Star Anise","category":"Spices"},{"id":"fennel-seeds","name":"Fennel Seeds","category":"Spices"},{"id":"mustard-seeds","name":"Mustard Seeds","category":"Spices"},{"id":"fenugreek","name":"Fenugreek","category":"Spices"},{"id":"nigella-seeds","name":"Nigella Seeds","category":"Spices"},{"id":"celery-seed","name":"Celery Seed","category":"Spices"},{"id":"poppy-seeds","name":"Poppy Seeds","category":"Spices"},{"id":"garlic-powder","name":"Garlic Powder","category":"Spices"},{"id":"onion-powder","name":"Onion Powder","category":"Spices"},{"id":"sumac","name":"Sumac","category":"Spices"},{"id":"saffron","name":"Saffron","category":"Spices"},{"id":"vanilla","name":"Vanilla","category":"Spices / Flavouring"},{"id":"bay-leaves","name":"Bay Leaves","category":"Spices"},{"id":"five-spice","name":"Five Spice","category":"Spices"},{"id":"orange-juice","name":"Orange juice","category":"Drink","preferredShopId":"farm-shop"},{"id":"skimmed-milk","name":"Skimmed milk","category":"Dairy","preferredShopId":"supermarket","available":false},{"id":"almond-drink-unsweetened","name":"Almond drink, unsweetened","category":"Dairy","preferredShopId":"supermarket","available":false},{"id":"greek-yogurt-0","name":"Greek yogurt 0%","category":"Dairy","preferredShopId":"supermarket","available":false},{"id":"cottage-cheese-low-fat","name":"Cottage cheese low fat","category":"Dairy","preferredShopId":"supermarket","available":false},{"id":"light-mayonnaise","name":"Light mayonnaise","category":"Sauce & Condiment","preferredShopId":"supermarket","available":false},{"id":"lemonade-regular","name":"Lemonade, regular","category":"Drink","preferredShopId":"supermarket","available":false},{"id":"spaghetti-gluten-free","name":"Spaghetti Gluten Free","category":"Pasta","preferredShopId":"supermarket","introducedInRevision":3},{"id":"spaghetti-gluten","name":"Spaghetti Gluten","category":"Pasta","preferredShopId":"supermarket","introducedInRevision":3},{"id":"jacobs-crackers","name":"Jacobs Crackers","category":"Snack & Sweet","preferredShopId":"supermarket","introducedInRevision":3},{"id":"nature-valley-bars","name":"Nature Valley Bars","category":"Snack & Sweet","preferredShopId":"supermarket","introducedInRevision":3}]}]}
+{
+  "shops": [
+    {
+      "id": "butchers",
+      "name": "Butchers",
+      "items": [
+        {
+          "id": "bacon",
+          "name": "Bacon",
+          "category": "Meat",
+          "preferredShopId": "farm-shop"
+        },
+        {
+          "id": "sausages",
+          "name": "Sausages",
+          "category": "Meat",
+          "preferredShopId": "farm-shop"
+        },
+        {
+          "id": "chicken",
+          "name": "Chicken",
+          "category": "Meat"
+        },
+        {
+          "id": "lamb-kebabs",
+          "name": "Lamb Kebabs",
+          "category": "Meat"
+        },
+        {
+          "id": "chicken-kebabs",
+          "name": "Chicken Kebabs",
+          "category": "Meat"
+        },
+        {
+          "id": "burgers",
+          "name": "Burgers",
+          "category": "Meat"
+        },
+        {
+          "id": "ham",
+          "name": "Ham",
+          "category": "Meat / Deli"
+        },
+        {
+          "id": "eggs",
+          "name": "Eggs",
+          "category": "Eggs"
+        },
+        {
+          "id": "black-pudding",
+          "name": "Black Pudding",
+          "category": "Other",
+          "preferredShopId": "butchers"
+        }
+      ]
+    },
+    {
+      "id": "farm-shop",
+      "name": "Farm Shop",
+      "items": [
+        {
+          "id": "eggs",
+          "name": "Eggs",
+          "category": "Eggs"
+        },
+        {
+          "id": "six-seed-bread",
+          "name": "Six Seed Bread",
+          "category": "Bread / Bakery"
+        },
+        {
+          "id": "sausage-roll",
+          "name": "Sausage Roll",
+          "category": "Bakery / Savoury"
+        },
+        {
+          "id": "cornish-pasty",
+          "name": "Cornish Pasty",
+          "category": "Bakery / Savoury"
+        },
+        {
+          "id": "seaweed-oat-biscuits",
+          "name": "Seaweed Oat Biscuits",
+          "category": "Biscuits / Snacks"
+        },
+        {
+          "id": "salami",
+          "name": "Salami",
+          "category": "Meat / Deli"
+        },
+        {
+          "id": "double-cream",
+          "name": "Double Cream",
+          "category": "Dairy"
+        },
+        {
+          "id": "yeast",
+          "name": "Yeast",
+          "category": "Baking"
+        },
+        {
+          "id": "hash-browns",
+          "name": "Hash Browns",
+          "category": "Frozen / Potato"
+        },
+        {
+          "id": "apples",
+          "name": "Apples",
+          "category": "Fruit",
+          "categoryOverride": true,
+          "introducedInRevision": 4,
+          "preferredShopId": "farm-shop"
+        },
+        {
+          "id": "strawberries",
+          "name": "Strawberries",
+          "category": "Fruit",
+          "categoryOverride": true,
+          "introducedInRevision": 4,
+          "preferredShopId": "farm-shop"
+        },
+        {
+          "id": "grapes",
+          "name": "Grapes",
+          "category": "Fruit",
+          "categoryOverride": true,
+          "introducedInRevision": 4,
+          "preferredShopId": "farm-shop"
+        },
+        {
+          "id": "limes",
+          "name": "Limes",
+          "category": "Fruit",
+          "categoryOverride": true,
+          "introducedInRevision": 4,
+          "preferredShopId": "farm-shop"
+        },
+        {
+          "id": "lemons",
+          "name": "Lemons",
+          "category": "Fruit",
+          "categoryOverride": true,
+          "introducedInRevision": 4,
+          "preferredShopId": "farm-shop"
+        },
+        {
+          "id": "fresh-orange",
+          "name": "Fresh Orange",
+          "category": "Fruit",
+          "categoryOverride": true,
+          "introducedInRevision": 4,
+          "preferredShopId": "farm-shop"
+        },
+        {
+          "id": "cabbage",
+          "name": "Cabbage",
+          "category": "Vegetables",
+          "categoryOverride": true,
+          "introducedInRevision": 4,
+          "preferredShopId": "farm-shop"
+        },
+        {
+          "id": "cauliflower",
+          "name": "Cauliflower",
+          "category": "Vegetables",
+          "categoryOverride": true,
+          "introducedInRevision": 4,
+          "preferredShopId": "farm-shop"
+        },
+        {
+          "id": "carrots",
+          "name": "Carrots",
+          "category": "Vegetables",
+          "categoryOverride": true,
+          "introducedInRevision": 4,
+          "preferredShopId": "farm-shop"
+        },
+        {
+          "id": "celery",
+          "name": "Celery",
+          "category": "Vegetables",
+          "categoryOverride": true,
+          "introducedInRevision": 4,
+          "preferredShopId": "farm-shop"
+        },
+        {
+          "id": "cucumber",
+          "name": "Cucumber",
+          "category": "Vegetables",
+          "categoryOverride": true,
+          "introducedInRevision": 4,
+          "preferredShopId": "farm-shop"
+        },
+        {
+          "id": "tomatoes",
+          "name": "Tomatoes",
+          "category": "Vegetables",
+          "categoryOverride": true,
+          "introducedInRevision": 4,
+          "preferredShopId": "farm-shop"
+        },
+        {
+          "id": "mushrooms",
+          "name": "Mushrooms",
+          "category": "Vegetables",
+          "categoryOverride": true,
+          "introducedInRevision": 4,
+          "preferredShopId": "farm-shop"
+        },
+        {
+          "id": "peppers",
+          "name": "Bell Peppers",
+          "category": "Vegetables",
+          "categoryOverride": true,
+          "introducedInRevision": 4,
+          "renameFrom": "Peppers",
+          "nutritionName": "Bell pepper, raw",
+          "preferredShopId": "farm-shop"
+        },
+        {
+          "id": "asparagus",
+          "name": "Asparagus",
+          "category": "Vegetables",
+          "categoryOverride": true,
+          "introducedInRevision": 4,
+          "preferredShopId": "farm-shop"
+        },
+        {
+          "id": "broccoli",
+          "name": "Broccoli",
+          "category": "Vegetables",
+          "categoryOverride": true,
+          "introducedInRevision": 4,
+          "preferredShopId": "farm-shop"
+        },
+        {
+          "id": "lettuce",
+          "name": "Lettuce",
+          "category": "Vegetables",
+          "categoryOverride": true,
+          "introducedInRevision": 4,
+          "preferredShopId": "farm-shop"
+        },
+        {
+          "id": "red-onion",
+          "name": "Red Onion",
+          "category": "Vegetables",
+          "categoryOverride": true,
+          "introducedInRevision": 4,
+          "preferredShopId": "farm-shop"
+        },
+        {
+          "id": "potatoes",
+          "name": "Potatoes",
+          "category": "Vegetables",
+          "categoryOverride": true,
+          "introducedInRevision": 4,
+          "preferredShopId": "farm-shop"
+        },
+        {
+          "id": "parsnips",
+          "name": "Parsnips",
+          "category": "Vegetables",
+          "categoryOverride": true,
+          "introducedInRevision": 4,
+          "preferredShopId": "farm-shop"
+        },
+        {
+          "id": "garlic",
+          "name": "Garlic",
+          "category": "Vegetables",
+          "categoryOverride": true,
+          "introducedInRevision": 4,
+          "preferredShopId": "farm-shop"
+        },
+        {
+          "id": "bacon",
+          "name": "Bacon",
+          "category": "Protein",
+          "preferredShopId": "farm-shop"
+        },
+        {
+          "id": "sausages",
+          "name": "Sausages",
+          "category": "Protein",
+          "preferredShopId": "farm-shop"
+        },
+        {
+          "id": "macorune",
+          "name": "Macorune",
+          "category": "Other",
+          "preferredShopId": "farm-shop"
+        },
+        {
+          "id": "samosa",
+          "name": "Samosa",
+          "category": "Other",
+          "preferredShopId": "farm-shop"
+        },
+        {
+          "id": "orange-juice",
+          "name": "Orange juice",
+          "category": "Drink",
+          "preferredShopId": "farm-shop"
+        },
+        {
+          "id": "spinach-raw",
+          "name": "Spinach, raw",
+          "category": "Vegetables",
+          "categoryOverride": true,
+          "introducedInRevision": 4,
+          "preferredShopId": "farm-shop"
+        },
+        {
+          "id": "kale-raw",
+          "name": "Kale, raw",
+          "category": "Vegetables",
+          "categoryOverride": true,
+          "introducedInRevision": 4,
+          "preferredShopId": "farm-shop"
+        },
+        {
+          "id": "onion-raw",
+          "name": "Onion, raw",
+          "category": "Vegetables",
+          "categoryOverride": true,
+          "introducedInRevision": 4,
+          "preferredShopId": "farm-shop"
+        },
+        {
+          "id": "avocado",
+          "name": "Avocado",
+          "category": "Vegetables",
+          "categoryOverride": true,
+          "introducedInRevision": 4,
+          "preferredShopId": "farm-shop"
+        },
+        {
+          "id": "banana",
+          "name": "Banana",
+          "category": "Fruit",
+          "categoryOverride": true,
+          "introducedInRevision": 4,
+          "preferredShopId": "farm-shop"
+        },
+        {
+          "id": "pear",
+          "name": "Pear",
+          "category": "Fruit",
+          "categoryOverride": true,
+          "introducedInRevision": 4,
+          "preferredShopId": "farm-shop"
+        },
+        {
+          "id": "blueberries",
+          "name": "Blueberries",
+          "category": "Fruit",
+          "categoryOverride": true,
+          "introducedInRevision": 4,
+          "preferredShopId": "farm-shop"
+        },
+        {
+          "id": "raspberries",
+          "name": "Raspberries",
+          "category": "Fruit",
+          "categoryOverride": true,
+          "introducedInRevision": 4,
+          "preferredShopId": "farm-shop"
+        },
+        {
+          "id": "blackberries",
+          "name": "Blackberries",
+          "category": "Fruit",
+          "categoryOverride": true,
+          "introducedInRevision": 4,
+          "preferredShopId": "farm-shop"
+        },
+        {
+          "id": "mango",
+          "name": "Mango",
+          "category": "Fruit",
+          "categoryOverride": true,
+          "introducedInRevision": 4,
+          "preferredShopId": "farm-shop"
+        },
+        {
+          "id": "pineapple",
+          "name": "Pineapple",
+          "category": "Fruit",
+          "categoryOverride": true,
+          "introducedInRevision": 4,
+          "preferredShopId": "farm-shop"
+        },
+        {
+          "id": "watermelon",
+          "name": "Watermelon",
+          "category": "Fruit",
+          "categoryOverride": true,
+          "introducedInRevision": 4,
+          "preferredShopId": "farm-shop"
+        },
+        {
+          "id": "melon-cantaloupe",
+          "name": "Melon, cantaloupe",
+          "category": "Fruit",
+          "categoryOverride": true,
+          "introducedInRevision": 4,
+          "preferredShopId": "farm-shop"
+        },
+        {
+          "id": "kiwi-fruit",
+          "name": "Kiwi fruit",
+          "category": "Fruit",
+          "categoryOverride": true,
+          "introducedInRevision": 4,
+          "preferredShopId": "farm-shop"
+        },
+        {
+          "id": "peach",
+          "name": "Peach",
+          "category": "Fruit",
+          "categoryOverride": true,
+          "introducedInRevision": 4,
+          "preferredShopId": "farm-shop"
+        },
+        {
+          "id": "plum",
+          "name": "Plum",
+          "category": "Fruit",
+          "categoryOverride": true,
+          "introducedInRevision": 4,
+          "preferredShopId": "farm-shop"
+        },
+        {
+          "id": "cherries",
+          "name": "Cherries",
+          "category": "Fruit",
+          "categoryOverride": true,
+          "introducedInRevision": 4,
+          "preferredShopId": "farm-shop"
+        },
+        {
+          "id": "dried-raisins",
+          "name": "Dried raisins",
+          "category": "Fruit",
+          "categoryOverride": true,
+          "introducedInRevision": 4,
+          "preferredShopId": "farm-shop"
+        },
+        {
+          "id": "dried-apricots",
+          "name": "Dried apricots",
+          "category": "Fruit",
+          "categoryOverride": true,
+          "introducedInRevision": 4,
+          "preferredShopId": "farm-shop"
+        },
+        {
+          "id": "brown-bread-flour",
+          "name": "Brown bread flour",
+          "category": "Baking",
+          "categoryOverride": true,
+          "introducedInRevision": 4,
+          "preferredShopId": "farm-shop"
+        },
+        {
+          "id": "flapjack",
+          "name": "Flapjack",
+          "category": "Snack & Sweet",
+          "categoryOverride": true,
+          "introducedInRevision": 4,
+          "preferredShopId": "farm-shop"
+        }
+      ]
+    },
+    {
+      "id": "health-food-shop",
+      "name": "Health Food Shop",
+      "items": [
+        {
+          "id": "oats",
+          "name": "Oats",
+          "category": "Grains & Staples"
+        },
+        {
+          "id": "buckwheat",
+          "name": "Buckwheat",
+          "category": "Grains & Staples"
+        },
+        {
+          "id": "nuts",
+          "name": "Nuts",
+          "category": "Nuts"
+        },
+        {
+          "id": "seeds",
+          "name": "Seeds",
+          "category": "Seeds"
+        },
+        {
+          "id": "dried-fruit",
+          "name": "Dried Fruit",
+          "category": "Dried Fruit"
+        },
+        {
+          "id": "salt",
+          "name": "Salt",
+          "category": "Salt / Seasoning"
+        }
+      ]
+    },
+    {
+      "id": "supermarket",
+      "name": "Supermarket",
+      "items": [
+        {
+          "id": "basmati-rice",
+          "name": "Basmati Rice",
+          "category": "Grains & Staples"
+        },
+        {
+          "id": "rice",
+          "name": "Rice",
+          "category": "Grains & Staples"
+        },
+        {
+          "id": "gluten-free-pasta",
+          "name": "Fusilli Gluten Free",
+          "category": "Pasta",
+          "categoryOverride": true,
+          "introducedInRevision": 4,
+          "renameFrom": "Gluten-Free Pasta"
+        },
+        {
+          "id": "pasta",
+          "name": "Pasta",
+          "category": "Pasta"
+        },
+        {
+          "id": "bagels",
+          "name": "Bagels",
+          "category": "Bread / Bakery"
+        },
+        {
+          "id": "tortilla-wraps",
+          "name": "Tortilla Wraps",
+          "category": "Bread / Bakery"
+        },
+        {
+          "id": "bread",
+          "name": "Bread",
+          "category": "Bread / Bakery"
+        },
+        {
+          "id": "butter",
+          "name": "Salted Butter",
+          "category": "Dairy",
+          "categoryOverride": true,
+          "introducedInRevision": 4,
+          "renameFrom": "Butter",
+          "nutritionName": "Butter"
+        },
+        {
+          "id": "mozzarella",
+          "name": "Mozzarella",
+          "category": "Dairy"
+        },
+        {
+          "id": "natural-yoghurt",
+          "name": "Natural Yoghurt",
+          "category": "Dairy"
+        },
+        {
+          "id": "cream-cheese",
+          "name": "Cream Cheese",
+          "category": "Dairy"
+        },
+        {
+          "id": "sour-cream",
+          "name": "Sour Cream",
+          "category": "Dairy"
+        },
+        {
+          "id": "oat-milk",
+          "name": "No Sugar Oat Milk",
+          "category": "Dairy",
+          "categoryOverride": true,
+          "introducedInRevision": 4,
+          "renameFrom": "Oat Milk",
+          "nutritionName": "Oat drink, unsweetened"
+        },
+        {
+          "id": "tuna",
+          "name": "Tinned Tuna",
+          "category": "Tinned",
+          "categoryOverride": true,
+          "introducedInRevision": 4,
+          "renameFrom": "Tuna",
+          "nutritionName": "Tuna, canned in spring water drained"
+        },
+        {
+          "id": "sardines",
+          "name": "Tinned Sardines",
+          "category": "Tinned",
+          "categoryOverride": true,
+          "introducedInRevision": 4,
+          "renameFrom": "Sardines",
+          "nutritionName": "Sardines, canned in oil drained"
+        },
+        {
+          "id": "mackerel",
+          "name": "Tinned Mackerel",
+          "category": "Tinned",
+          "categoryOverride": true,
+          "introducedInRevision": 4,
+          "renameFrom": "Mackerel",
+          "nutritionName": "Mackerel, cooked"
+        },
+        {
+          "id": "salmon",
+          "name": "Tinned Salmon",
+          "category": "Tinned",
+          "categoryOverride": true,
+          "introducedInRevision": 4,
+          "renameFrom": "Salmon",
+          "nutritionName": "Salmon, cooked"
+        },
+        {
+          "id": "chickpeas",
+          "name": "Chickpeas",
+          "category": "Tinned",
+          "categoryOverride": true,
+          "introducedInRevision": 4
+        },
+        {
+          "id": "beans",
+          "name": "Beans",
+          "category": "Tinned",
+          "categoryOverride": true,
+          "introducedInRevision": 4
+        },
+        {
+          "id": "tinned-tomatoes",
+          "name": "Tinned Tomatoes",
+          "category": "Tinned",
+          "categoryOverride": true,
+          "introducedInRevision": 4
+        },
+        {
+          "id": "coconut-cream",
+          "name": "Coconut Cream",
+          "category": "Tinned",
+          "categoryOverride": true,
+          "introducedInRevision": 4
+        },
+        {
+          "id": "fish-fingers",
+          "name": "Fish Fingers",
+          "category": "Frozen",
+          "categoryOverride": true,
+          "introducedInRevision": 4
+        },
+        {
+          "id": "gluten-free-fish-fingers",
+          "name": "Gluten-Free Fish Fingers",
+          "category": "Frozen",
+          "categoryOverride": true,
+          "introducedInRevision": 4
+        },
+        {
+          "id": "crisps",
+          "name": "Crisps",
+          "category": "Snacks"
+        },
+        {
+          "id": "chocolate",
+          "name": "Chocolate",
+          "category": "Snacks"
+        },
+        {
+          "id": "tea",
+          "name": "Tea",
+          "category": "Drinks"
+        },
+        {
+          "id": "coffee",
+          "name": "Coffee",
+          "category": "Drinks"
+        },
+        {
+          "id": "coriander-ground",
+          "name": "Coriander (Ground)",
+          "category": "Spices"
+        },
+        {
+          "id": "cumin",
+          "name": "Cumin",
+          "category": "Spices"
+        },
+        {
+          "id": "paprika",
+          "name": "Paprika",
+          "category": "Spices"
+        },
+        {
+          "id": "smoked-paprika",
+          "name": "Smoked Paprika",
+          "category": "Spices"
+        },
+        {
+          "id": "turmeric",
+          "name": "Turmeric",
+          "category": "Spices"
+        },
+        {
+          "id": "garam-masala",
+          "name": "Garam Masala",
+          "category": "Spices"
+        },
+        {
+          "id": "black-pepper",
+          "name": "Black Pepper",
+          "category": "Spices"
+        },
+        {
+          "id": "white-pepper",
+          "name": "White Pepper",
+          "category": "Spices"
+        },
+        {
+          "id": "cayenne-pepper",
+          "name": "Cayenne Pepper",
+          "category": "Spices"
+        },
+        {
+          "id": "chilli-powder",
+          "name": "Chilli Powder",
+          "category": "Spices"
+        },
+        {
+          "id": "chilli-flakes",
+          "name": "Chilli Flakes",
+          "category": "Spices"
+        },
+        {
+          "id": "cumin-seeds",
+          "name": "Cumin Seeds",
+          "category": "Spices"
+        },
+        {
+          "id": "coriander-seeds",
+          "name": "Coriander Seeds",
+          "category": "Spices"
+        },
+        {
+          "id": "cinnamon",
+          "name": "Cinnamon",
+          "category": "Spices"
+        },
+        {
+          "id": "nutmeg",
+          "name": "Nutmeg",
+          "category": "Spices"
+        },
+        {
+          "id": "allspice",
+          "name": "Allspice",
+          "category": "Spices",
+          "preferredShopId": "supermarket",
+          "available": false
+        },
+        {
+          "id": "ginger-ground",
+          "name": "Ginger (Ground)",
+          "category": "Spices"
+        },
+        {
+          "id": "cardamom",
+          "name": "Cardamom",
+          "category": "Spices"
+        },
+        {
+          "id": "cloves",
+          "name": "Cloves",
+          "category": "Spices"
+        },
+        {
+          "id": "star-anise",
+          "name": "Star Anise",
+          "category": "Spices"
+        },
+        {
+          "id": "fennel-seeds",
+          "name": "Fennel Seeds",
+          "category": "Spices"
+        },
+        {
+          "id": "mustard-seeds",
+          "name": "Mustard Seeds",
+          "category": "Spices"
+        },
+        {
+          "id": "fenugreek",
+          "name": "Fenugreek",
+          "category": "Spices"
+        },
+        {
+          "id": "nigella-seeds",
+          "name": "Nigella Seeds",
+          "category": "Spices"
+        },
+        {
+          "id": "celery-seed",
+          "name": "Celery Seed",
+          "category": "Spices"
+        },
+        {
+          "id": "poppy-seeds",
+          "name": "Poppy Seeds",
+          "category": "Spices"
+        },
+        {
+          "id": "garlic-powder",
+          "name": "Garlic Powder",
+          "category": "Spices"
+        },
+        {
+          "id": "onion-powder",
+          "name": "Onion Powder",
+          "category": "Spices"
+        },
+        {
+          "id": "sumac",
+          "name": "Sumac",
+          "category": "Spices"
+        },
+        {
+          "id": "saffron",
+          "name": "Saffron",
+          "category": "Spices"
+        },
+        {
+          "id": "vanilla",
+          "name": "Vanilla",
+          "category": "Spices / Flavouring"
+        },
+        {
+          "id": "bay-leaves",
+          "name": "Bay Leaves",
+          "category": "Spices"
+        },
+        {
+          "id": "five-spice",
+          "name": "Five Spice",
+          "category": "Spices"
+        },
+        {
+          "id": "orange-juice",
+          "name": "Orange juice",
+          "category": "Drink",
+          "preferredShopId": "farm-shop"
+        },
+        {
+          "id": "skimmed-milk",
+          "name": "Skimmed milk",
+          "category": "Dairy",
+          "preferredShopId": "supermarket",
+          "available": false
+        },
+        {
+          "id": "almond-drink-unsweetened",
+          "name": "Almond drink, unsweetened",
+          "category": "Dairy",
+          "preferredShopId": "supermarket",
+          "available": false
+        },
+        {
+          "id": "greek-yogurt-0",
+          "name": "Greek yogurt 0%",
+          "category": "Dairy",
+          "preferredShopId": "supermarket",
+          "available": false
+        },
+        {
+          "id": "cottage-cheese-low-fat",
+          "name": "Cottage cheese low fat",
+          "category": "Dairy",
+          "preferredShopId": "supermarket",
+          "available": false
+        },
+        {
+          "id": "light-mayonnaise",
+          "name": "Light mayonnaise",
+          "category": "Sauce & Condiment",
+          "preferredShopId": "supermarket",
+          "available": false
+        },
+        {
+          "id": "lemonade-regular",
+          "name": "Lemonade, regular",
+          "category": "Drink",
+          "preferredShopId": "supermarket",
+          "available": false
+        },
+        {
+          "id": "spaghetti-gluten-free",
+          "name": "Spaghetti Gluten Free",
+          "category": "Pasta",
+          "preferredShopId": "supermarket",
+          "introducedInRevision": 3
+        },
+        {
+          "id": "spaghetti-gluten",
+          "name": "Spaghetti Gluten",
+          "category": "Pasta",
+          "preferredShopId": "supermarket",
+          "introducedInRevision": 3
+        },
+        {
+          "id": "jacobs-crackers",
+          "name": "Jacobs Crackers",
+          "category": "Snack & Sweet",
+          "preferredShopId": "supermarket",
+          "introducedInRevision": 3
+        },
+        {
+          "id": "nature-valley-bars",
+          "name": "Nature Valley Bars",
+          "category": "Snack & Sweet",
+          "preferredShopId": "supermarket",
+          "introducedInRevision": 3
+        },
+        {
+          "id": "unsalted-butter",
+          "name": "Unsalted Butter",
+          "category": "Dairy",
+          "categoryOverride": true,
+          "introducedInRevision": 4
+        },
+        {
+          "id": "semi-skimmed-oat-milk",
+          "name": "Semi Skimmed Oat Milk",
+          "category": "Dairy",
+          "categoryOverride": true,
+          "introducedInRevision": 4
+        },
+        {
+          "id": "fusilli-gluten",
+          "name": "Fusilli Gluten",
+          "category": "Pasta",
+          "categoryOverride": true,
+          "introducedInRevision": 4
+        },
+        {
+          "id": "tinned-cod",
+          "name": "Tinned Cod",
+          "category": "Tinned",
+          "categoryOverride": true,
+          "introducedInRevision": 4
+        },
+        {
+          "id": "tinned-haddock",
+          "name": "Tinned Haddock",
+          "category": "Tinned",
+          "categoryOverride": true,
+          "introducedInRevision": 4
+        },
+        {
+          "id": "tinned-prawns",
+          "name": "Tinned Prawns",
+          "category": "Tinned",
+          "categoryOverride": true,
+          "introducedInRevision": 4
+        },
+        {
+          "id": "baked-beans-in-tomato-sauce",
+          "name": "Baked beans in tomato sauce",
+          "category": "Tinned",
+          "categoryOverride": true,
+          "introducedInRevision": 4
+        },
+        {
+          "id": "coconut-milk-canned",
+          "name": "Coconut milk, canned",
+          "category": "Tinned",
+          "categoryOverride": true,
+          "introducedInRevision": 4
+        },
+        {
+          "id": "beans-and-sausages",
+          "name": "Beans and Sausages",
+          "category": "Tinned",
+          "categoryOverride": true,
+          "introducedInRevision": 4
+        },
+        {
+          "id": "tomato-pesto",
+          "name": "Tomato Pesto",
+          "category": "Sauce & Condiment",
+          "categoryOverride": true,
+          "introducedInRevision": 4
+        },
+        {
+          "id": "chicken-nuggets",
+          "name": "Chicken Nuggets",
+          "category": "Frozen",
+          "categoryOverride": true,
+          "introducedInRevision": 4
+        },
+        {
+          "id": "peas",
+          "name": "Peas",
+          "category": "Frozen",
+          "categoryOverride": true,
+          "introducedInRevision": 4
+        },
+        {
+          "id": "fish-pieces",
+          "name": "Fish Pieces",
+          "category": "Frozen",
+          "categoryOverride": true,
+          "introducedInRevision": 4
+        },
+        {
+          "id": "chicken-burger",
+          "name": "Chicken Burger",
+          "category": "Frozen",
+          "categoryOverride": true,
+          "introducedInRevision": 4
+        },
+        {
+          "id": "ice-cream-raspberry-ripple",
+          "name": "Ice Cream Raspberry Ripple",
+          "category": "Frozen",
+          "categoryOverride": true,
+          "introducedInRevision": 4
+        },
+        {
+          "id": "ice-cream-vanilla",
+          "name": "Ice cream, vanilla",
+          "category": "Frozen",
+          "categoryOverride": true,
+          "introducedInRevision": 4
+        },
+        {
+          "id": "apples",
+          "name": "Apples",
+          "category": "Fruit",
+          "categoryOverride": true,
+          "introducedInRevision": 4,
+          "preferredShopId": "farm-shop"
+        },
+        {
+          "id": "strawberries",
+          "name": "Strawberries",
+          "category": "Fruit",
+          "categoryOverride": true,
+          "introducedInRevision": 4,
+          "preferredShopId": "farm-shop"
+        },
+        {
+          "id": "grapes",
+          "name": "Grapes",
+          "category": "Fruit",
+          "categoryOverride": true,
+          "introducedInRevision": 4,
+          "preferredShopId": "farm-shop"
+        },
+        {
+          "id": "limes",
+          "name": "Limes",
+          "category": "Fruit",
+          "categoryOverride": true,
+          "introducedInRevision": 4,
+          "preferredShopId": "farm-shop"
+        },
+        {
+          "id": "lemons",
+          "name": "Lemons",
+          "category": "Fruit",
+          "categoryOverride": true,
+          "introducedInRevision": 4,
+          "preferredShopId": "farm-shop"
+        },
+        {
+          "id": "fresh-orange",
+          "name": "Fresh Orange",
+          "category": "Fruit",
+          "categoryOverride": true,
+          "introducedInRevision": 4,
+          "preferredShopId": "farm-shop"
+        },
+        {
+          "id": "cabbage",
+          "name": "Cabbage",
+          "category": "Vegetables",
+          "categoryOverride": true,
+          "introducedInRevision": 4,
+          "preferredShopId": "farm-shop"
+        },
+        {
+          "id": "cauliflower",
+          "name": "Cauliflower",
+          "category": "Vegetables",
+          "categoryOverride": true,
+          "introducedInRevision": 4,
+          "preferredShopId": "farm-shop"
+        },
+        {
+          "id": "carrots",
+          "name": "Carrots",
+          "category": "Vegetables",
+          "categoryOverride": true,
+          "introducedInRevision": 4,
+          "preferredShopId": "farm-shop"
+        },
+        {
+          "id": "celery",
+          "name": "Celery",
+          "category": "Vegetables",
+          "categoryOverride": true,
+          "introducedInRevision": 4,
+          "preferredShopId": "farm-shop"
+        },
+        {
+          "id": "cucumber",
+          "name": "Cucumber",
+          "category": "Vegetables",
+          "categoryOverride": true,
+          "introducedInRevision": 4,
+          "preferredShopId": "farm-shop"
+        },
+        {
+          "id": "tomatoes",
+          "name": "Tomatoes",
+          "category": "Vegetables",
+          "categoryOverride": true,
+          "introducedInRevision": 4,
+          "preferredShopId": "farm-shop"
+        },
+        {
+          "id": "mushrooms",
+          "name": "Mushrooms",
+          "category": "Vegetables",
+          "categoryOverride": true,
+          "introducedInRevision": 4,
+          "preferredShopId": "farm-shop"
+        },
+        {
+          "id": "peppers",
+          "name": "Bell Peppers",
+          "category": "Vegetables",
+          "categoryOverride": true,
+          "introducedInRevision": 4,
+          "preferredShopId": "farm-shop",
+          "renameFrom": "Peppers",
+          "nutritionName": "Bell pepper, raw"
+        },
+        {
+          "id": "asparagus",
+          "name": "Asparagus",
+          "category": "Vegetables",
+          "categoryOverride": true,
+          "introducedInRevision": 4,
+          "preferredShopId": "farm-shop"
+        },
+        {
+          "id": "broccoli",
+          "name": "Broccoli",
+          "category": "Vegetables",
+          "categoryOverride": true,
+          "introducedInRevision": 4,
+          "preferredShopId": "farm-shop"
+        },
+        {
+          "id": "lettuce",
+          "name": "Lettuce",
+          "category": "Vegetables",
+          "categoryOverride": true,
+          "introducedInRevision": 4,
+          "preferredShopId": "farm-shop"
+        },
+        {
+          "id": "red-onion",
+          "name": "Red Onion",
+          "category": "Vegetables",
+          "categoryOverride": true,
+          "introducedInRevision": 4,
+          "preferredShopId": "farm-shop"
+        },
+        {
+          "id": "potatoes",
+          "name": "Potatoes",
+          "category": "Vegetables",
+          "categoryOverride": true,
+          "introducedInRevision": 4,
+          "preferredShopId": "farm-shop"
+        },
+        {
+          "id": "parsnips",
+          "name": "Parsnips",
+          "category": "Vegetables",
+          "categoryOverride": true,
+          "introducedInRevision": 4,
+          "preferredShopId": "farm-shop"
+        },
+        {
+          "id": "garlic",
+          "name": "Garlic",
+          "category": "Vegetables",
+          "categoryOverride": true,
+          "introducedInRevision": 4,
+          "preferredShopId": "farm-shop"
+        },
+        {
+          "id": "spinach-raw",
+          "name": "Spinach, raw",
+          "category": "Vegetables",
+          "categoryOverride": true,
+          "introducedInRevision": 4,
+          "preferredShopId": "farm-shop"
+        },
+        {
+          "id": "kale-raw",
+          "name": "Kale, raw",
+          "category": "Vegetables",
+          "categoryOverride": true,
+          "introducedInRevision": 4,
+          "preferredShopId": "farm-shop"
+        },
+        {
+          "id": "onion-raw",
+          "name": "Onion, raw",
+          "category": "Vegetables",
+          "categoryOverride": true,
+          "introducedInRevision": 4,
+          "preferredShopId": "farm-shop"
+        },
+        {
+          "id": "avocado",
+          "name": "Avocado",
+          "category": "Vegetables",
+          "categoryOverride": true,
+          "introducedInRevision": 4,
+          "preferredShopId": "farm-shop"
+        },
+        {
+          "id": "banana",
+          "name": "Banana",
+          "category": "Fruit",
+          "categoryOverride": true,
+          "introducedInRevision": 4,
+          "preferredShopId": "farm-shop"
+        },
+        {
+          "id": "pear",
+          "name": "Pear",
+          "category": "Fruit",
+          "categoryOverride": true,
+          "introducedInRevision": 4,
+          "preferredShopId": "farm-shop"
+        },
+        {
+          "id": "blueberries",
+          "name": "Blueberries",
+          "category": "Fruit",
+          "categoryOverride": true,
+          "introducedInRevision": 4,
+          "preferredShopId": "farm-shop"
+        },
+        {
+          "id": "raspberries",
+          "name": "Raspberries",
+          "category": "Fruit",
+          "categoryOverride": true,
+          "introducedInRevision": 4,
+          "preferredShopId": "farm-shop"
+        },
+        {
+          "id": "blackberries",
+          "name": "Blackberries",
+          "category": "Fruit",
+          "categoryOverride": true,
+          "introducedInRevision": 4,
+          "preferredShopId": "farm-shop"
+        },
+        {
+          "id": "mango",
+          "name": "Mango",
+          "category": "Fruit",
+          "categoryOverride": true,
+          "introducedInRevision": 4,
+          "preferredShopId": "farm-shop"
+        },
+        {
+          "id": "pineapple",
+          "name": "Pineapple",
+          "category": "Fruit",
+          "categoryOverride": true,
+          "introducedInRevision": 4,
+          "preferredShopId": "farm-shop"
+        },
+        {
+          "id": "watermelon",
+          "name": "Watermelon",
+          "category": "Fruit",
+          "categoryOverride": true,
+          "introducedInRevision": 4,
+          "preferredShopId": "farm-shop"
+        },
+        {
+          "id": "melon-cantaloupe",
+          "name": "Melon, cantaloupe",
+          "category": "Fruit",
+          "categoryOverride": true,
+          "introducedInRevision": 4,
+          "preferredShopId": "farm-shop"
+        },
+        {
+          "id": "kiwi-fruit",
+          "name": "Kiwi fruit",
+          "category": "Fruit",
+          "categoryOverride": true,
+          "introducedInRevision": 4,
+          "preferredShopId": "farm-shop"
+        },
+        {
+          "id": "peach",
+          "name": "Peach",
+          "category": "Fruit",
+          "categoryOverride": true,
+          "introducedInRevision": 4,
+          "preferredShopId": "farm-shop"
+        },
+        {
+          "id": "plum",
+          "name": "Plum",
+          "category": "Fruit",
+          "categoryOverride": true,
+          "introducedInRevision": 4,
+          "preferredShopId": "farm-shop"
+        },
+        {
+          "id": "cherries",
+          "name": "Cherries",
+          "category": "Fruit",
+          "categoryOverride": true,
+          "introducedInRevision": 4,
+          "preferredShopId": "farm-shop"
+        },
+        {
+          "id": "dried-raisins",
+          "name": "Dried raisins",
+          "category": "Fruit",
+          "categoryOverride": true,
+          "introducedInRevision": 4,
+          "preferredShopId": "farm-shop"
+        },
+        {
+          "id": "dried-apricots",
+          "name": "Dried apricots",
+          "category": "Fruit",
+          "categoryOverride": true,
+          "introducedInRevision": 4,
+          "preferredShopId": "farm-shop"
+        },
+        {
+          "id": "sweet-pepper",
+          "name": "Sweet Pepper",
+          "category": "Vegetables",
+          "categoryOverride": true,
+          "introducedInRevision": 4
+        },
+        {
+          "id": "purple-broccoli",
+          "name": "Purple Broccoli",
+          "category": "Vegetables",
+          "categoryOverride": true,
+          "introducedInRevision": 4
+        },
+        {
+          "id": "fine-beans",
+          "name": "Fine Beans",
+          "category": "Vegetables",
+          "categoryOverride": true,
+          "introducedInRevision": 4
+        },
+        {
+          "id": "brown-bread-flour",
+          "name": "Brown bread flour",
+          "category": "Baking",
+          "categoryOverride": true,
+          "introducedInRevision": 4,
+          "preferredShopId": "farm-shop"
+        },
+        {
+          "id": "flapjack",
+          "name": "Flapjack",
+          "category": "Snack & Sweet",
+          "categoryOverride": true,
+          "introducedInRevision": 4,
+          "preferredShopId": "farm-shop"
+        }
+      ]
+    }
+  ]
+}

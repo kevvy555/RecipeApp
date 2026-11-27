@@ -130,16 +130,30 @@ export function applyShoppingCatalogRevision(state, seedCatalog = null) {
     return updated;
   });
 
-  const existingIds = new Set(next.items.map(item => item.id));
-  const existingNameKeys = new Set(next.items.map(item => catalogItemNameKey(item.name)).filter(Boolean));
   for (const seedItem of seedCatalog?.items || []) {
     if (!seedItem.introducedInRevision) continue;
-    const key = catalogItemNameKey(seedItem.name);
-    if (existingIds.has(seedItem.id) || (key && existingNameKeys.has(key))) continue;
-    const added = structuredClone(seedItem);
-    next.items.push(added);
-    existingIds.add(added.id);
-    if (key) existingNameKeys.add(key);
+    const equivalent = findEquivalentCatalogItem(next.items, seedItem.name);
+    const previous = seedItem.renameFrom && findEquivalentCatalogItem(next.items, seedItem.renameFrom);
+    const existing = equivalent || next.items.find(item => item.id === seedItem.id) || previous;
+    if (!existing) {
+      next.items.push(structuredClone(seedItem));
+      continue;
+    }
+    if (seedItem.introducedInRevision < 4) continue;
+    // Keep existing identities, preferences and explicit availability choices.
+    if (equivalent && previous && equivalent.id !== previous.id) {
+      for (const link of previous.shops || []) {
+        if (seedItem.shops?.some(shop => shop.shopId === link.shopId)) link.available = false;
+      }
+    }
+    if (seedItem.renameFrom && catalogItemNameKey(existing.name) === catalogItemNameKey(seedItem.renameFrom)) {
+      existing.name = seedItem.name;
+    }
+    if (seedItem.categoryOverride) existing.category = seedItem.category;
+    existing.shops ||= [];
+    for (const link of seedItem.shops || []) {
+      if (!existing.shops.some(shop => shop.shopId === link.shopId)) existing.shops.push(structuredClone(link));
+    }
   }
 
   next.shopping = structuredClone(next.shopping || { shops: [] });
@@ -169,21 +183,23 @@ export function buildSeedCatalog(foodSeed, shoppingSeed) {
       const key = sourceItem.name.trim().toLowerCase();
       let item = itemByShoppingName.get(key);
       if (!item) {
-        const foodName = SHOPPING_FOOD_ALIASES[sourceItem.name] || sourceItem.name;
+        const foodName = sourceItem.nutritionName || SHOPPING_FOOD_ALIASES[sourceItem.name] || sourceItem.name;
         const food = foodByName.get(foodName.toLowerCase()) || null;
-        const id = uniqueId(sourceItem.name, usedIds);
+        const id = uniqueId(sourceItem.renameFrom || sourceItem.name, usedIds);
         const preferredShopId = sourceItem.preferredShopId || shop.id;
         item = {
           id,
           name: sourceItem.name,
-          category: food?.category || sourceItem.category || 'Other',
+          category: sourceItem.categoryOverride ? sourceItem.category : (food?.category || sourceItem.category || 'Other'),
           isFood: true,
           caloriesPer100g: Number.isFinite(food?.caloriesPer100g) ? food.caloriesPer100g : null,
           notes: food?.notes || '',
           preferredShopId,
           shops: [shopLink(shop.id, sourceItem.available !== false)],
           source: 'seed',
-          introducedInRevision: Number(sourceItem.introducedInRevision) || undefined
+          introducedInRevision: Number(sourceItem.introducedInRevision) || undefined,
+          categoryOverride: sourceItem.categoryOverride || undefined,
+          renameFrom: sourceItem.renameFrom || undefined
         };
         items.push(item);
         itemByShoppingName.set(key, item);
