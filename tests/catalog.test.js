@@ -181,3 +181,37 @@ test('shopping category override wins over nutrition category', () => {
   assert.equal(catalog.items[0].category, 'Frozen');
   assert.equal(catalog.items[0].caloriesPer100g, 207);
 });
+
+test('revision 5 retires generic nuts without losing historical references', () => {
+  const state = { items: [
+    { id: 'generic', name: 'Nuts', category: 'Nuts', shops: [{ shopId: 'health-food-shop', available: true }] },
+    { id: 'custom', name: 'Mixed seeds', category: 'Nuts & Seeds' }
+  ], recipes: [], shopping: { shops: [{ id: 'health-food-shop', frequency: { generic: 3 }, current: { quantities: { generic: 1 }, collected: {}, sizes: {} } }] } };
+  const catalog = { items: [], retiredItemNames: ['Nuts'] };
+  const next = applyShoppingCatalogRevision(state, catalog);
+  assert.equal(isItemShoppingEligible(next.items[0]), false);
+  assert.equal(next.items[1].category, 'Seeds');
+  assert.equal(next.shopping.shops[0].frequency.generic, 3);
+  assert.equal(next.shopping.shops[0].current.quantities.generic, undefined);
+  assert.equal(applyShoppingCatalogRevision({ items: [state.items[0]] }, catalog).items.length, 0);
+});
+
+test('revision 5 shares named nuts and seeds and keeps vitamins out of food ingredients', () => {
+  const catalog = buildSeedCatalog({ Nuts: [['Almonds', 579, '']] }, { shops: [
+    { id: 'farm-shop', items: [
+      { name: 'Almonds', category: 'Nuts', categoryOverride: true, introducedInRevision: 5, preferredShopId: 'health-food-shop' },
+      { name: 'Vitamin D', category: 'Vitamins', isFood: false, introducedInRevision: 5 }
+    ] },
+    { id: 'health-food-shop', items: [{ name: 'Almonds', category: 'Nuts', introducedInRevision: 5 }] }
+  ] });
+  const state = { items: [{ id: 'local-almonds', name: 'Almonds', category: 'Nuts & Seeds', preferredShopId: 'health-food-shop', shops: [{ shopId: 'health-food-shop', available: true }] }] };
+  const next = applyShoppingCatalogRevision(state, catalog);
+  assert.equal(next.items.length, 2);
+  assert.equal(next.items[0].id, 'local-almonds');
+  assert.equal(next.items[0].category, 'Nuts');
+  assert.equal(itemAvailableAtShop(next.items[0], 'farm-shop'), true);
+  assert.equal(itemAvailableAtShop(next.items[0], 'health-food-shop'), true);
+  assert.equal(next.items[1].isFood, false);
+  assert.equal(next.items[1].caloriesPer100g, null);
+  assert.equal(itemAvailableAtShop(next.items[1], 'farm-shop'), true);
+});

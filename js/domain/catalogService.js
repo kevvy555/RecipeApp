@@ -89,7 +89,7 @@ function flattenFoodSeed(foodSeed) {
 function defaultShopForFood(food) {
   const name = food.name.toLowerCase();
   if (['fruit','vegetable'].includes(food.category.toLowerCase())) return 'farm-shop';
-  if (food.category === 'Nuts & Seeds') return 'health-food-shop';
+  if (['Nuts', 'Seeds', 'Nuts & Seeds'].includes(food.category)) return 'health-food-shop';
   if (food.category === 'Protein' && !/(tofu|quorn|tempeh)/.test(name)) return 'butchers';
   return 'supermarket';
 }
@@ -114,7 +114,7 @@ export function isShoppingPreparationVariant(name) {
 }
 
 export function isItemShoppingEligible(item) {
-  return !isShoppingPreparationVariant(item?.name);
+  return !item?.retired && !isShoppingPreparationVariant(item?.name);
 }
 
 export function applyShoppingCatalogRevision(state, seedCatalog = null) {
@@ -150,9 +150,28 @@ export function applyShoppingCatalogRevision(state, seedCatalog = null) {
       existing.name = seedItem.name;
     }
     if (seedItem.categoryOverride) existing.category = seedItem.category;
+    if (seedItem.isFood === false) { existing.isFood = false; existing.caloriesPer100g = null; }
     existing.shops ||= [];
     for (const link of seedItem.shops || []) {
       if (!existing.shops.some(shop => shop.shopId === link.shopId)) existing.shops.push(structuredClone(link));
+    }
+  }
+
+  const retiredNames = new Set((seedCatalog?.retiredItemNames || []).map(catalogItemNameKey));
+  next.items = next.items.filter(item => {
+    if (!retiredNames.has(catalogItemNameKey(item.name))) return true;
+    hiddenIds.add(item.id);
+    // Retain referenced historical records, but never offer them for shopping.
+    const referenced = (next.recipes || []).some(recipe => (recipe.ingredients || []).some(ingredient => (ingredient.itemId || ingredient.foodId) === item.id))
+      || (next.shopping?.shops || []).some(shop => Object.hasOwn(shop.frequency || {}, item.id));
+    if (!referenced) return false;
+    item.retired = true;
+    return true;
+  });
+  // Custom records from the former combined category also need a category.
+  if (retiredNames.has('nuts')) {
+    for (const item of next.items) {
+      if (item.category === 'Nuts & Seeds') item.category = /seed/i.test(item.name) ? 'Seeds' : 'Nuts';
     }
   }
 
@@ -191,8 +210,8 @@ export function buildSeedCatalog(foodSeed, shoppingSeed) {
           id,
           name: sourceItem.name,
           category: sourceItem.categoryOverride ? sourceItem.category : (food?.category || sourceItem.category || 'Other'),
-          isFood: true,
-          caloriesPer100g: Number.isFinite(food?.caloriesPer100g) ? food.caloriesPer100g : null,
+          isFood: sourceItem.isFood !== false,
+          caloriesPer100g: sourceItem.isFood !== false && Number.isFinite(food?.caloriesPer100g) ? food.caloriesPer100g : null,
           notes: food?.notes || '',
           preferredShopId,
           shops: [shopLink(shop.id, sourceItem.available !== false)],
@@ -236,7 +255,7 @@ export function buildSeedCatalog(foodSeed, shoppingSeed) {
     legacySeedIdToItemId[food.legacySeedId] = id;
   }
 
-  return { items, shops, legacySeedIdToItemId, legacyShoppingItemToItemId };
+  return { items, shops, legacySeedIdToItemId, legacyShoppingItemToItemId, retiredItemNames: shoppingSeed?.retiredItemNames || [] };
 }
 
 export function normalizeItem(input, fallbackShopId='supermarket') {

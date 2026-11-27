@@ -442,17 +442,17 @@
         {
           "id": "dried-raisins",
           "name": "Dried raisins",
-          "category": "Fruit",
+          "category": "Dried Fruit",
           "categoryOverride": true,
-          "introducedInRevision": 4,
+          "introducedInRevision": 5,
           "preferredShopId": "farm-shop"
         },
         {
           "id": "dried-apricots",
           "name": "Dried apricots",
-          "category": "Fruit",
+          "category": "Dried Fruit",
           "categoryOverride": true,
-          "introducedInRevision": 4,
+          "introducedInRevision": 5,
           "preferredShopId": "farm-shop"
         },
         {
@@ -470,6 +470,259 @@
           "categoryOverride": true,
           "introducedInRevision": 4,
           "preferredShopId": "farm-shop"
+        },
+        {
+          "id": "almonds",
+          "name": "Almonds",
+          "category": "Nuts",
+          "categoryOverride": true,
+          "introducedInRevision": 5,
+          "preferredShopId": "health-food-shop"
+        },
+        {
+          "id": "peanuts",
+          "name": "Peanuts",
+          "category": "Nuts",
+          "categoryOverride": true,
+          "introducedInRevision": 5,
+          "preferredShopId": "health-food-shop"
+        },
+        {
+          "id": "cashews",
+          "name": "Cashews",
+          "category": "Nuts",
+          "categoryOverride": true,
+          "introducedInRevision": 5,
+          "preferredShopId": "health-food-shop"
+        },
+        {
+          "id": "walnuts",
+          "name": "Walnuts",
+          "category": "Nuts",
+          "categoryOverride": true,
+          "introducedInRevision": 5,
+          "preferredShopId": "health-food-shop"
+        },
+        {
+          "id": "pistachios",
+          "name": "Pistachios",
+          "category": "Nuts",
+          "categoryOverride": true,
+          "introducedInRevision": 5,
+          "preferredShopId": "health-food-shop"
+        },
+        {
+          "id": "hazelnuts",
+          "name": "Hazelnuts",
+          "category": "Nuts",
+          "categoryOverride": true,
+          "introducedInRevision": 5,
+          "preferredShopId": "health-food-shop"
+        },
+        {
+          "id": "peanut-butter",
+          "name": "Peanut butter",
+          "category": "Nuts",
+          "categoryOverride": true,
+          "introducedInRevision": 5,
+          "preferredShopId": "health-food-shop"
+        },
+        {
+          "id": "almond-butter",
+          "name": "Almond butter",
+          "category": "Nuts",
+          "categoryOverride": true,
+          "introducedInRevision": 5,
+          "preferredShopId": "health-food-shop"
+        },
+        {
+          "id": "chia-seeds",
+          "name": "Chia seeds",
+          "category": "Seeds",
+          "categoryOverride": true,
+          "introducedInRevision": 5,
+          "preferredShopId": "health-food-shop"
+        },
+        {
+          "id": "pumpkin-seeds",
+          "name": "Pumpkin seeds",
+          "category": "Seeds",
+          "categoryOverride": true,
+          "introducedInRevision": 5,
+          "preferredShopId": "health-food-shop"
+        },
+        {
+          "id": "sunflower-seeds",
+          "name": "Sunflower seeds",
+          "category": "Seeds",
+          "categoryOverride": true,
+          "introducedInRevision": 5,
+          "preferredShopId": "health-food-shop"
+        },
+        {
+          "id": "flaxseed",
+          "name": "Flaxseed",
+          "category": "Seeds",
+          "categoryOverride": true,
+          "introducedInRevision": 5,
+          "preferredShopId": "health-food-shop"
+        },
+        {
+          "id": "brazil-nuts",
+          "name": "Brazil nuts",
+          "category": "Nuts",
+          "categoryOverride": true,
+          "introducedInRevision": 5
+        },
+        {
+          "id": "pecans",
+          "name": "Pecans",
+          "category": "Nuts",
+          "categoryOverride": true,
+          "introducedInRevision": 5
+        },
+        {
+          "id": "macadamia-nuts",
+          "name": "Macadamia nuts",
+          "category": "Nuts",
+          "categoryOverride": true,
+          "introducedInRevision": 5
+        },
+        {
+          "id": "pine-nuts",
+          "name": "Pine nuts",
+          "category": "Nuts",
+          "categoryOverride": true,
+          "introducedInRevision": 5
+        },
+        {
+          "id": "chestnuts",
+          "name": "Chestnuts",
+          "category": "Nuts",
+          "categoryOverride": true,
+          "introducedInRevision": 5
+        },
+        {
+          "id": "sesame-seeds",
+          "name": "Sesame seeds",
+          "category": "Seeds",
+          "categoryOverride": true,
+          "introducedInRevision": 5
+        },
+        {
+          "id": "hemp-seeds",
+          "name": "Hemp seeds",
+          "category": "Seeds",
+          "categoryOverride": true,
+          "introducedInRevision": 5
+        },
+        {
+          "id": "sultanas",
+          "name": "Sultanas",
+          "category": "Dried Fruit",
+          "categoryOverride": true,
+          "introducedInRevision": 5
+        },
+        {
+          "id": "currants",
+          "name": "Currants",
+          "category": "Dried Fruit",
+          "categoryOverride": true,
+          "introducedInRevision": 5
+        },
+        {
+          "id": "dates",
+          "name": "Dates",
+          "category": "Dried Fruit",
+          "categoryOverride": true,
+          "introducedInRevision": 5
+        },
+        {
+          "id": "dried-figs",
+          "name": "Dried figs",
+          "category": "Dried Fruit",
+          "categoryOverride": true,
+          "introducedInRevision": 5
+        },
+        {
+          "id": "prunes",
+          "name": "Prunes",
+          "category": "Dried Fruit",
+          "categoryOverride": true,
+          "introducedInRevision": 5
+        },
+        {
+          "id": "dried-cranberries",
+          "name": "Dried cranberries",
+          "category": "Dried Fruit",
+          "categoryOverride": true,
+          "introducedInRevision": 5
+        },
+        {
+          "id": "dried-mango",
+          "name": "Dried mango",
+          "category": "Dried Fruit",
+          "categoryOverride": true,
+          "introducedInRevision": 5
+        },
+        {
+          "id": "banana-chips",
+          "name": "Banana chips",
+          "category": "Dried Fruit",
+          "categoryOverride": true,
+          "introducedInRevision": 5
+        },
+        {
+          "id": "dried-apple",
+          "name": "Dried apple",
+          "category": "Dried Fruit",
+          "categoryOverride": true,
+          "introducedInRevision": 5
+        },
+        {
+          "id": "dried-pineapple",
+          "name": "Dried pineapple",
+          "category": "Dried Fruit",
+          "categoryOverride": true,
+          "introducedInRevision": 5
+        },
+        {
+          "id": "dried-coconut",
+          "name": "Dried coconut",
+          "category": "Dried Fruit",
+          "categoryOverride": true,
+          "introducedInRevision": 5
+        },
+        {
+          "id": "rectangular-rice-crackers",
+          "name": "Rectangular Rice Crackers",
+          "category": "Biscuits / Snacks",
+          "categoryOverride": true,
+          "introducedInRevision": 5
+        },
+        {
+          "id": "ester-c",
+          "name": "Ester C",
+          "category": "Vitamins",
+          "categoryOverride": true,
+          "introducedInRevision": 5,
+          "isFood": false
+        },
+        {
+          "id": "vitamin-d",
+          "name": "Vitamin D",
+          "category": "Vitamins",
+          "categoryOverride": true,
+          "introducedInRevision": 5,
+          "isFood": false
+        },
+        {
+          "id": "vitamin-b12",
+          "name": "Vitamin B12",
+          "category": "Vitamins",
+          "categoryOverride": true,
+          "introducedInRevision": 5,
+          "isFood": false
         }
       ]
     },
@@ -488,11 +741,6 @@
           "category": "Grains & Staples"
         },
         {
-          "id": "nuts",
-          "name": "Nuts",
-          "category": "Nuts"
-        },
-        {
           "id": "seeds",
           "name": "Seeds",
           "category": "Seeds"
@@ -506,6 +754,102 @@
           "id": "salt",
           "name": "Salt",
           "category": "Salt / Seasoning"
+        },
+        {
+          "id": "almonds",
+          "name": "Almonds",
+          "category": "Nuts",
+          "categoryOverride": true,
+          "introducedInRevision": 5,
+          "preferredShopId": "health-food-shop"
+        },
+        {
+          "id": "peanuts",
+          "name": "Peanuts",
+          "category": "Nuts",
+          "categoryOverride": true,
+          "introducedInRevision": 5,
+          "preferredShopId": "health-food-shop"
+        },
+        {
+          "id": "cashews",
+          "name": "Cashews",
+          "category": "Nuts",
+          "categoryOverride": true,
+          "introducedInRevision": 5,
+          "preferredShopId": "health-food-shop"
+        },
+        {
+          "id": "walnuts",
+          "name": "Walnuts",
+          "category": "Nuts",
+          "categoryOverride": true,
+          "introducedInRevision": 5,
+          "preferredShopId": "health-food-shop"
+        },
+        {
+          "id": "pistachios",
+          "name": "Pistachios",
+          "category": "Nuts",
+          "categoryOverride": true,
+          "introducedInRevision": 5,
+          "preferredShopId": "health-food-shop"
+        },
+        {
+          "id": "hazelnuts",
+          "name": "Hazelnuts",
+          "category": "Nuts",
+          "categoryOverride": true,
+          "introducedInRevision": 5,
+          "preferredShopId": "health-food-shop"
+        },
+        {
+          "id": "peanut-butter",
+          "name": "Peanut butter",
+          "category": "Nuts",
+          "categoryOverride": true,
+          "introducedInRevision": 5,
+          "preferredShopId": "health-food-shop"
+        },
+        {
+          "id": "almond-butter",
+          "name": "Almond butter",
+          "category": "Nuts",
+          "categoryOverride": true,
+          "introducedInRevision": 5,
+          "preferredShopId": "health-food-shop"
+        },
+        {
+          "id": "chia-seeds",
+          "name": "Chia seeds",
+          "category": "Seeds",
+          "categoryOverride": true,
+          "introducedInRevision": 5,
+          "preferredShopId": "health-food-shop"
+        },
+        {
+          "id": "pumpkin-seeds",
+          "name": "Pumpkin seeds",
+          "category": "Seeds",
+          "categoryOverride": true,
+          "introducedInRevision": 5,
+          "preferredShopId": "health-food-shop"
+        },
+        {
+          "id": "sunflower-seeds",
+          "name": "Sunflower seeds",
+          "category": "Seeds",
+          "categoryOverride": true,
+          "introducedInRevision": 5,
+          "preferredShopId": "health-food-shop"
+        },
+        {
+          "id": "flaxseed",
+          "name": "Flaxseed",
+          "category": "Seeds",
+          "categoryOverride": true,
+          "introducedInRevision": 5,
+          "preferredShopId": "health-food-shop"
         }
       ]
     },
@@ -1351,17 +1695,17 @@
         {
           "id": "dried-raisins",
           "name": "Dried raisins",
-          "category": "Fruit",
+          "category": "Dried Fruit",
           "categoryOverride": true,
-          "introducedInRevision": 4,
+          "introducedInRevision": 5,
           "preferredShopId": "farm-shop"
         },
         {
           "id": "dried-apricots",
           "name": "Dried apricots",
-          "category": "Fruit",
+          "category": "Dried Fruit",
           "categoryOverride": true,
-          "introducedInRevision": 4,
+          "introducedInRevision": 5,
           "preferredShopId": "farm-shop"
         },
         {
@@ -1403,5 +1747,8 @@
         }
       ]
     }
+  ],
+  "retiredItemNames": [
+    "Nuts"
   ]
 }
